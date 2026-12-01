@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAZIEL — Classic Literature Book Catalogue</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container top-bar">
+      <nav class="side-nav" aria-label="Primary navigation">
+        <a href="#catalogue" class="active-link">Catalogue</a>
+        <a href="#featured">Curated Choices</a>
+        <a href="#about-raziel">About Raziel</a>
+        <a href="#about">About Archive</a>
+        <a href="#contact">Contact &amp; Requests</a>
+      </nav>
+      <div class="brand-mark">RAZIEL</div>
+      <div class="a11y-toolbar" role="region" aria-label="Accessibility display controls">
+        <button type="button" id="toggle-font" class="a11y-btn" aria-pressed="false" title="Increase text size">
+          A+ Large Text
+        </button>
+        <button type="button" id="toggle-contrast" class="a11y-btn" aria-pressed="false" title="Toggle high contrast mode">
+          High Contrast
+        </button>
+      </div>
+    </div>
+
+    <div class="container hero-stage">
+      <div class="hero-layout">
+        <div class="hero-left">
+          <h1 class="hero-display" aria-label="Read Your Destiny">
+            <span class="hero-line-1">READ</span>
+            <span class="hero-line-2">your</span>
+            <span class="hero-line-3">DESTINY</span>
+          </h1>
+
+          <div class="hero-caption-block">
+            <p class="caption-lead">Our archive. What we preserve.<br />Each artifact is a key to understanding.</p>
+            <p class="caption-sub">Curated by Jasmine Raziel C. Payoran — 16 classic works across Fyodor Dostoevsky, Russian masters, and enduring world literature.</p>
+            <div class="pill-cta-group">
+              <a href="#catalogue" class="pill-btn">Browse All 16 Books</a>
+              <a href="#catalogue" class="circle-arrow" aria-label="Jump to the Raziel catalogue">&rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-tome-wrap">
+            <svg class="hero-tome-svg" viewBox="0 0 360 430" role="img" aria-label="Illustrated leather-bound Raziel Tome with glowing golden sigil">
+              <defs>
+                <linearGradient id="leatherGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#6b4a3d" />
+                  <stop offset="50%" stop-color="#483028" />
+                  <stop offset="100%" stop-color="#2b1b16" />
+                </linearGradient>
+                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fff1c9" />
+                  <stop offset="50%" stop-color="#e5b869" />
+                  <stop offset="100%" stop-color="#9e7130" />
+                </linearGradient>
+                <linearGradient id="pedestalGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#a88b76" />
+                  <stop offset="50%" stop-color="#e3d2c3" />
+                  <stop offset="100%" stop-color="#8c715e" />
+                </linearGradient>
+                <filter id="sigilGlow" x="-30%" y="-30%" width="160%" height="160%">
+                  <feGaussianBlur stdDeviation="5" result="blur" />
+                  <feMerge>
+                    <feMergeNode in="blur" />
+                    <feMergeNode in="SourceGraphic" />
+                  </feMerge>
+                </filter>
+              </defs>
+
+              <ellipse cx="180" cy="402" rx="115" ry="14" fill="rgba(43, 27, 22, 0.22)" />
+              <polygon points="65,365 295,365 275,388 85,388" fill="url(#pedestalGrad)" />
+              <rect x="65" y="356" width="230" height="10" rx="3" fill="#cbb6a4" />
+
+              <g transform="rotate(-7 180 195)">
+                <rect x="86" y="42" width="198" height="278" rx="14" fill="#efe4d4" stroke="#b89f86" stroke-width="2" />
+                <rect x="76" y="34" width="198" height="278" rx="14" fill="url(#leatherGrad)" stroke="#231410" stroke-width="2.5" />
+                <rect x="76" y="34" width="24" height="278" rx="8" fill="#2f1d17" />
+                <line x1="100" y1="36" x2="100" y2="310" stroke="url(#goldGrad)" stroke-width="2" />
+                <rect x="112" y="50" width="148" height="246" rx="8" fill="none" stroke="url(#goldGrad)" stroke-width="2.2" />
+                <rect x="118" y="56" width="136" height="234" rx="5" fill="none" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="4 3" />
+                <path d="M112,72 L130,50 M260,72 L242,50 M112,274 L130,296 M260,274 L242,296" stroke="url(#goldGrad)" stroke-width="2.5" />
+
+                <g filter="url(#sigilGlow)" stroke="url(#goldGrad)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="186,95 224,132 148,132" stroke-width="2.6" />
+                  <polygon points="186,245 224,208 148,208" stroke-width="2.6" />
+                  <line x1="186" y1="84" x2="186" y2="256" stroke-width="2.6" />
+                  <line x1="146" y1="142" x2="226" y2="198" stroke-width="2.4" />
+                  <line x1="226" y1="142" x2="146" y2="198" stroke-width="2.4" />
+                  <circle cx="186" cy="170" r="32" stroke-width="1.6" />
+                  <circle cx="186" cy="84" r="4" fill="#fff1c9" />
+                  <circle cx="186" cy="256" r="4" fill="#fff1c9" />
+                </g>
+
+                <polygon points="145,312 162,312 162,344 153.5,335 145,344" fill="#a8b5bd" />
+                <polygon points="205,312 222,312 222,344 213.5,335 205,344" fill="#a8b5bd" />
+              </g>
+            </svg>
+
+            <div class="tome-tag-stack">
+              <span class="tome-badge">THE CHRONICLES OF RAZIEL</span>
+              <span class="tome-badge sub">16 CLASSIC VOLUMES</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="featured" class="pink-band" aria-labelledby="featured-heading">
+      <div class="container">
+        <div class="band-header">
+          <span class="band-tab">RUSSIAN REALISM</span>
+          <h2 id="featured-heading" class="band-title">CURATED CHOICES</h2>
+        </div>
+
+        <div class="featured-trio">
+          <article class="featured-card">
+            <button type="button" class="art-cover-btn" data-book-id="1" aria-label="Open details for Crime and Punishment">
+              <svg class="book-art-svg" viewBox="0 0 220 290" role="img" aria-hidden="true">
+                <defs>
+                  <linearGradient id="cpBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#2b3842" />
+                    <stop offset="100%" stop-color="#13191e" />
+                  </linearGradient>
+                </defs>
+                <rect width="220" height="290" rx="14" fill="url(#cpBg)" />
+                <rect x="12" y="12" width="196" height="266" rx="9" fill="none" stroke="#d9b26f" stroke-width="1.8" />
+                <circle cx="110" cy="175" r="56" fill="none" stroke="#d9b26f" stroke-width="1.4" />
+                <circle cx="110" cy="175" r="42" fill="none" stroke="#8aa3b5" stroke-width="1" stroke-dasharray="3 3" />
+                <path d="M72,225 Q110,145 148,225" fill="none" stroke="#e5c585" stroke-width="2.2" />
+                <path d="M110,122 L110,228 M84,175 L136,175" stroke="#d9b26f" stroke-width="1.4" />
+                <text x="110" y="44" text-anchor="middle" fill="#e5c585" font-family="Georgia, serif" font-size="11" letter-spacing="2">DOSTOEVSKY</text>
+                <text x="110" y="68" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="16" font-weight="bold">CRIME &amp;</text>
+                <text x="110" y="88" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="16" font-weight="bold">PUNISHMENT</text>
+                <text x="110" y="262" text-anchor="middle" fill="#cbb389" font-family="Georgia, serif" font-size="10" letter-spacing="3">1866</text>
+              </svg>
+            </button>
+            <div class="featured-card-foot">
+              <button type="button" class="read-now-btn" data-book-id="1">Read Details &rarr;</button>
+              <p class="featured-sub">Saint Petersburg psychological classic.</p>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <button type="button" class="art-cover-btn" data-book-id="2" aria-label="Open details for The Brothers Karamazov">
+              <svg class="book-art-svg" viewBox="0 0 220 290" role="img" aria-hidden="true">
+                <defs>
+                  <linearGradient id="bkBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#3b2622" />
+                    <stop offset="100%" stop-color="#1a100e" />
+                  </linearGradient>
+                </defs>
+                <rect width="220" height="290" rx="14" fill="url(#bkBg)" />
+                <rect x="12" y="12" width="196" height="266" rx="9" fill="none" stroke="#e2b464" stroke-width="2" />
+                <circle cx="110" cy="175" r="54" fill="#261714" stroke="#e2b464" stroke-width="2" />
+                <circle cx="110" cy="175" r="36" fill="none" stroke="#f2d394" stroke-width="1.5" />
+                <polygon points="110,126 116,166 156,175 116,184 110,224 104,184 64,175 104,166" fill="#e2b464" />
+                <text x="110" y="44" text-anchor="middle" fill="#f2d394" font-family="Georgia, serif" font-size="11" letter-spacing="2">DOSTOEVSKY</text>
+                <text x="110" y="68" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="15" font-weight="bold">BROTHERS</text>
+                <text x="110" y="88" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="15" font-weight="bold">KARAMAZOV</text>
+                <text x="110" y="262" text-anchor="middle" fill="#d9b77c" font-family="Georgia, serif" font-size="10" letter-spacing="3">1880</text>
+              </svg>
+            </button>
+            <div class="featured-card-foot">
+              <button type="button" class="read-now-btn" data-book-id="2">Read Details &rarr;</button>
+              <p class="featured-sub">Faith, free will, and family reckoning.</p>
+            </div>
+          </article>
+
+          <article class="featured-card">
+            <button type="button" class="art-cover-btn" data-book-id="3" aria-label="Open details for Notes from Underground">
+              <svg class="book-art-svg" viewBox="0 0 220 290" role="img" aria-hidden="true">
+                <defs>
+                  <linearGradient id="nuBg" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#1d2738" />
+                    <stop offset="100%" stop-color="#0d121c" />
+                  </linearGradient>
+                </defs>
+                <rect width="220" height="290" rx="14" fill="url(#nuBg)" />
+                <rect x="12" y="12" width="196" height="266" rx="9" fill="none" stroke="#d7b679" stroke-width="1.8" />
+                <circle cx="110" cy="175" r="55" fill="none" stroke="#d7b679" stroke-width="1.2" />
+                <circle cx="110" cy="175" r="38" fill="none" stroke="#7f96b8" stroke-width="1" />
+                <circle cx="110" cy="175" r="20" fill="none" stroke="#f5dfa8" stroke-width="1.4" />
+                <circle cx="110" cy="175" r="5" fill="#f5dfa8" />
+                <circle cx="138" cy="148" r="3" fill="#ffffff" />
+                <circle cx="82" cy="198" r="2.5" fill="#ffffff" />
+                <text x="110" y="44" text-anchor="middle" fill="#d7b679" font-family="Georgia, serif" font-size="11" letter-spacing="2">DOSTOEVSKY</text>
+                <text x="110" y="68" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="15" font-weight="bold">NOTES FROM</text>
+                <text x="110" y="88" text-anchor="middle" fill="#ffffff" font-family="Georgia, serif" font-size="14" font-weight="bold">UNDERGROUND</text>
+                <text x="110" y="262" text-anchor="middle" fill="#c7b082" font-family="Georgia, serif" font-size="10" letter-spacing="3">1864</text>
+              </svg>
+            </button>
+            <div class="featured-card-foot">
+              <button type="button" class="read-now-btn" data-book-id="3">Read Details &rarr;</button>
+              <p class="featured-sub">Existential diary from the shadows.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="editorial-section" aria-labelledby="about-heading">
+      <div class="container editorial-grid">
+        <div class="editorial-copy">
+          <h2 id="about-heading" class="visually-hidden">About the Raziel Classic Archive</h2>
+          <p>Our archive preserves enduring classic literature, pairing timeless novels with illustrated covers, live search, keyboard-accessible dialogs, and screen-reader announcements.</p>
+          <p>Explore sixteen foundational books—led by seven works from Fyodor Dostoevsky alongside Tolstoy, Chekhov, Gogol, Turgenev, Bulgakov, Austen, Shelley, Bront&euml;, and Hugo.</p>
+          <div class="pill-cta-group">
+            <a href="#catalogue" class="pill-btn">Explore Catalogue</a>
+            <a href="#contact" class="circle-arrow" aria-label="Jump to contact section">&rarr;</a>
+          </div>
+          <div class="giant-watermark" aria-hidden="true">RAZIEL</div>
+        </div>
+
+        <div class="editorial-collage" aria-hidden="true">
+          <svg class="collage-svg" viewBox="0 0 380 340">
+            <g transform="translate(20, 10) rotate(-6 80 90)">
+              <rect x="22" y="18" width="120" height="145" rx="6" fill="#e6cfa8" stroke="#8a6842" stroke-width="2" />
+              <rect x="14" y="10" width="136" height="18" rx="9" fill="#c8a878" stroke="#8a6842" stroke-width="2" />
+              <rect x="14" y="152" width="136" height="18" rx="9" fill="#c8a878" stroke="#8a6842" stroke-width="2" />
+              <circle cx="82" cy="90" r="24" fill="none" stroke="#8a6842" stroke-width="2" />
+              <path d="M82,66 L82,114 M58,90 L106,90" stroke="#8a6842" stroke-width="2" />
+            </g>
+
+            <g transform="translate(195, 22)">
+              <rect x="0" y="0" width="150" height="140" rx="14" fill="#3a2926" />
+              <path d="M22,26 Q75,38 75,26 L75,112 Q75,122 22,112 Z" fill="#f7ebd8" />
+              <path d="M128,26 Q75,38 75,26 L75,112 Q75,122 128,112 Z" fill="#efe0c8" />
+              <line x1="75" y1="26" x2="75" y2="116" stroke="#9e8267" stroke-width="2" />
+            </g>
+
+            <g transform="translate(185, 175) rotate(-8 85 75)">
+              <rect x="18" y="8" width="132" height="148" rx="12" fill="#182436" stroke="#d8b36c" stroke-width="2.5" />
+              <circle cx="84" cy="82" r="42" fill="none" stroke="#d8b36c" stroke-width="1.2" />
+              <polyline points="58,96 74,68 92,84 110,58" fill="none" stroke="#fff2cf" stroke-width="1.8" />
+              <circle cx="58" cy="96" r="3" fill="#fff2cf" />
+              <circle cx="74" cy="68" r="3" fill="#fff2cf" />
+              <circle cx="92" cy="84" r="3" fill="#fff2cf" />
+              <circle cx="110" cy="58" r="3" fill="#fff2cf" />
+            </g>
+
+            <path d="M45,270 C100,235 130,305 185,275" fill="none" stroke="#c78a96" stroke-width="10" stroke-linecap="round" opacity="0.55" />
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogue" class="catalogue-section" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="catalogue-top">
+          <h2 id="collections-heading" class="section-heading">Our collections</h2>
+          <p class="section-sub">Search by title, author, or year, filter by literary tradition, or inspect any volume for full synopsis and call number.</p>
+        </div>
+
+        <div class="catalogue-controls-bar">
+          <div class="search-box">
+            <label for="book-search" class="visually-hidden">Search classic books by title, author, or year</label>
+            <input type="search" id="book-search" placeholder="Search title, author, or year (e.g., Dostoevsky, 1866)..." autocomplete="off" />
+            <button type="button" id="clear-search" class="clear-btn" hidden>Clear</button>
+          </div>
+
+          <div class="filter-controls" role="group" aria-label="Filter classic books by category">
+            <button type="button" class="filter-pill active" data-filter="all" aria-pressed="true">All Classics (16)</button>
+            <button type="button" class="filter-pill" data-filter="dostoevsky" aria-pressed="false">Fyodor Dostoevsky (7)</button>
+            <button type="button" class="filter-pill" data-filter="russian" aria-pressed="false">Russian Masters (5)</button>
+            <button type="button" class="filter-pill" data-filter="european" aria-pressed="false">World Classics (4)</button>
+            <button type="button" class="filter-pill" data-filter="saved" aria-pressed="false">Reading List (<span id="saved-count">0</span>)</button>
+          </div>
+        </div>
+
+        <p id="results-status" class="results-status" role="status" aria-live="polite">
+          Showing all 16 classic books.
+        </p>
+
+        <div id="book-grid" class="book-grid"></div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <p>No classic books matched your search or filter.</p>
+          <button type="button" id="reset-filters-btn" class="pill-btn">Reset Search &amp; Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="about-raziel" class="about-raziel-section" aria-labelledby="about-raziel-heading">
+      <div class="container">
+        <div class="scrapbook-banner">
+          <div class="scrapbook-meta-bar">
+            <span>Curator: Jasmine Raziel C. Payoran (Azie)</span>
+            <span>Archive Edition &bull; Classic Catalogue</span>
+          </div>
+          <h2 id="about-raziel-heading" class="scrapbook-title">About Raziel</h2>
+          <p class="scrapbook-tagline">A classic book catalogue shaped by late-night reading, visual storytelling, and first-year computer science craft.</p>
+        </div>
+
+        <div class="scrapbook-grid">
+          <article class="scrapbook-card card-profile">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>Profile</h3>
+            <p class="scrapbook-role">BS Computer Science Student &bull; Adamson University (Manila)</p>
+            <p>Azie curates timeless classic literature—especially Fyodor Dostoevsky—alongside clean front-end layouts and expressive graphic design.</p>
+          </article>
+
+          <article class="scrapbook-card card-story">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>My Story</h3>
+            <p>Every novel in this catalogue opens a window into human conscience, inner conflict, and quiet resilience—turning a simple reading list into a personal archive.</p>
+          </article>
+
+          <article class="scrapbook-card card-about-grid">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>About Me</h3>
+            <dl class="scrapbook-mini-facts">
+              <div>
+                <dt>Name</dt>
+                <dd>Jasmine Raziel (Azie)</dd>
+              </div>
+              <div>
+                <dt>Focus</dt>
+                <dd>CS &amp; Web Design</dd>
+              </div>
+              <div>
+                <dt>Author</dt>
+                <dd>Dostoevsky</dd>
+              </div>
+              <div>
+                <dt>Base</dt>
+                <dd>Manila / QC</dd>
+              </div>
+            </dl>
+          </article>
+
+          <article class="scrapbook-card card-journey">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>My Journey</h3>
+            <ul class="scrapbook-milestones">
+              <li><strong>Starting Point:</strong> Breaking down logic, math, and code step by step.</li>
+              <li><strong>Turning Point:</strong> Combining HTML, CSS, and JavaScript with editorial design.</li>
+              <li><strong>Core Lesson:</strong> Clarity and accessibility make every page welcoming.</li>
+            </ul>
+          </article>
+
+          <article class="scrapbook-card card-strengths">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>What I Do Well</h3>
+            <div class="scrapbook-bubbles">
+              <span>Clean Web Layouts</span>
+              <span>Visual Storytelling</span>
+              <span>Step-by-Step Logic</span>
+            </div>
+          </article>
+
+          <article class="scrapbook-card card-keywords">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>Keywords That Describe Me</h3>
+            <p class="keyword-tags">Thoughtful &bull; Curious &bull; Creative &bull; Resilient &bull; Detail-Oriented</p>
+          </article>
+
+          <article class="scrapbook-card card-headed">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>Where I&rsquo;m Headed</h3>
+            <p>Growing as a computer science student, refining interactive web projects, and building meaningful digital experiences one page at a time.</p>
+          </article>
+
+          <article class="scrapbook-card card-thankyou">
+            <span class="scrapbook-pin" aria-hidden="true">&#10047;</span>
+            <h3>Thank You</h3>
+            <p>Thank you for exploring the Raziel Classic Book Catalogue. Pick a volume, save it to your reading list, and stay awhile.</p>
+            <a href="#catalogue" class="pill-btn">Back to 16 Classic Books</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="genre-badge">Curator &amp; Archive Desk</span>
+          <h2 id="contact-heading" class="section-heading">Contact Raziel</h2>
+          <p class="contact-intro">Have a question about an edition, want to reserve a classic volume, or suggest a literary work for the archive? Reach out directly using the details or inquiry form below.</p>
+
+          <dl class="contact-details-list">
+            <div>
+              <dt>Curator</dt>
+              <dd>Jasmine Raziel C. Payoran (Azie)</dd>
+            </div>
+            <div>
+              <dt>Contact Number</dt>
+              <dd>09531659581</dd>
+            </div>
+            <div>
+              <dt>Archive Email</dt>
+              <dd><a href="mailto:razielpayoran@gmail.com">razielpayoran@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Reading Desk Hours</dt>
+              <dd>Monday &ndash; Saturday, 9:00 AM &ndash; 6:00 PM (PHT)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <h3>Send a Book Inquiry</h3>
+          <div class="form-field">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" required placeholder="e.g., Clara Reyes" />
+          </div>
+          <div class="form-field">
+            <label for="sender-email">Email Address</label>
+            <input type="email" id="sender-email" name="email" required placeholder="e.g., clara@example.com" />
+          </div>
+          <div class="form-field">
+            <label for="inquiry-topic">Inquiry Topic</label>
+            <select id="inquiry-topic" name="topic">
+              <option value="Book Reservation">Reserve an Available Book</option>
+              <option value="Edition Question">Ask About a Translation or Edition</option>
+              <option value="Book Recommendation">Recommend a Classic Book</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="3" required placeholder="Write your title request or question here..."></textarea>
+          </div>
+          <button type="submit" class="pill-btn submit-btn">Send Inquiry</button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="book-modal" class="book-dialog" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close book details">&times;</button>
+      <span id="modal-badge" class="genre-badge"></span>
+      <h2 id="modal-title"></h2>
+      <p id="modal-meta" class="modal-meta"></p>
+      <p id="modal-synopsis" class="modal-synopsis"></p>
+      <div class="modal-actions">
+        <span id="modal-status" class="status"></span>
+        <div class="modal-btn-group">
+          <button type="button" id="modal-bookmark-btn" class="outline-pill-btn">Save to Reading List</button>
+          <button type="button" id="modal-done-btn" class="pill-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p><strong>RAZIEL</strong> &bull; Curated by Jasmine Raziel C. Payoran &bull; Introduction to Computing Final Project</p>
+      <a href="#top" class="back-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
